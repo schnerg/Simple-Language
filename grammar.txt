@@ -1,0 +1,5 @@
+expression  : term ( (+ or -) term )
+term        : factor ( ( * or / ) factor )
+factor      : INT | FLOAT
+						: ( + or - ) factor
+						: L_PAREN expression R_PAREN
